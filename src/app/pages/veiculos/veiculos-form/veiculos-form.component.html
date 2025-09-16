@@ -1,14 +1,23 @@
-<mat-form-field appearance="fill">
-  <mat-label>Modelo</mat-label>
-  <input matInput placeholder="Modelo">
-</mat-form-field>
+<form [formGroup]="veiculoForm" (ngSubmit)="onSubmit()" class="veiculo-form">
+  <div class="form-section">
+    <mat-form-field appearance="outline">
+      <mat-label>Modelo</mat-label>
+      <input matInput formControlName="modelo">
+    </mat-form-field>
 
-<mat-form-field appearance="fill">
-  <mat-label>Ano Fabricação</mat-label>
-  <input type="number" matInput placeholder="Ano Fabricação">
-</mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>Ano de Fabricação</mat-label>
+      <input matInput formControlName="anoFabricacao" type="number">
+    </mat-form-field>
 
-<mat-form-field appearance="fill">
-  <mat-label>Placa</mat-label>
-  <input matInput placeholder="Placa">
-</mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>Placa</mat-label>
+      <input matInput formControlName="placa">
+    </mat-form-field>
+  </div>
+
+  <div class="form-actions">
+    <button mat-raised-button type="submit" [disabled]="veiculoForm.invalid">Salvar Veículo</button>
+  </div>
+</form>
+

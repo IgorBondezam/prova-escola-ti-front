@@ -12,7 +12,7 @@ import {
 } from '@angular/material/table';
 import { Router } from '@angular/router';
 import { take } from 'rxjs';
-import { Veiculo } from '../../shared/domain/veiculos';
+import { Veiculo } from '../../../shared/domain/veiculos';
 import { VeiculosService } from '../veiculos.service';
 
 @Component({

@@ -8,8 +8,8 @@ export const routes: Routes = [
     path: 'veiculos',
     children: [
       { path: '',   component: VeiculosListComponent },
-      { path: 'new ',   component:VeiculosFormComponent },
-      { path: ':id ',   component:VeiculosFormComponent },
+      { path: 'new',   component:VeiculosFormComponent },
+      { path: ':id',   component:VeiculosFormComponent },
     ]
   },
   {
