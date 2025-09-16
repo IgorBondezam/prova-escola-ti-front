@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { AcessoriosComponent } from './acessorios.component';
+import { VeiculosFormComponent } from './acessorios-form.component';
 
-describe('AcessoriosComponent', () => {
-  let component: AcessoriosComponent;
-  let fixture: ComponentFixture<AcessoriosComponent>;
+describe('VeiculosFormComponent', () => {
+  let component: VeiculosFormComponent;
+  let fixture: ComponentFixture<VeiculosFormComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [AcessoriosComponent]
+      imports: [VeiculosFormComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(AcessoriosComponent);
+    fixture = TestBed.createComponent(VeiculosFormComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

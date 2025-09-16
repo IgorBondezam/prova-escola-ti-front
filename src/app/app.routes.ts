@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
-import { AcessoriosComponent } from './pages/acessorios/acessorios.component';
+import { AcessoriosFormComponent } from './pages/acessorios/acessorios-form/acessorios-form.component';
+import { AcessoriosListComponent } from './pages/acessorios/acessorios-list/acessorios-list.component';
 import { VeiculosFormComponent } from './pages/veiculos/veiculos-form/veiculos-form.component';
 import { VeiculosListComponent } from './pages/veiculos/veiculos-list/veiculos-list.component';
 
@@ -14,6 +15,10 @@ export const routes: Routes = [
   },
   {
     path: 'acessorios',
-    component: AcessoriosComponent,
+    children: [
+      { path: '',   component: AcessoriosListComponent },
+      { path: 'new',   component:AcessoriosFormComponent },
+      { path: ':id',   component:AcessoriosFormComponent },
+    ]
   }
 ];

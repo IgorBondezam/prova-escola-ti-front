@@ -1,0 +1,13 @@
+<form [formGroup]="acessorioForm" (ngSubmit)="onSubmit()">
+  <div class="form-section">
+    <mat-form-field appearance="outline">
+      <mat-label>Nome</mat-label>
+      <input matInput formControlName="nome">
+    </mat-form-field>
+  </div>
+
+  <div class="form-actions">
+    <button mat-raised-button type="submit" [disabled]="acessorioForm.invalid">Salvar Acessório</button>
+  </div>
+</form>
+
