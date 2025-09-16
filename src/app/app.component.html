@@ -1,0 +1,17 @@
+<div style="display: flex; height: 100vh; width: 100vw;">
+<mat-sidenav-container class="example-container" style="width: auto; height: 100%">
+  <mat-sidenav #sidenav mode="side" [(opened)]="opened">
+    <div style="display: flex; justify-content: center; flex-direction: column">
+      <button mat-button (click)="redirectRoutes('veiculos')">Veículos</button>
+      <button mat-button (click)="redirectRoutes('acessorios')">Acessórios</button>
+    </div>
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    <p><mat-checkbox [(ngModel)]="opened"></mat-checkbox></p>
+  </mat-sidenav-content>
+</mat-sidenav-container>
+
+<router-outlet>
+</router-outlet>
+</div>
