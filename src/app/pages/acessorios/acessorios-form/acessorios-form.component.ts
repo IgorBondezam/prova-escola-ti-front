@@ -1,3 +1,4 @@
+import { NgIf } from '@angular/common';
 import { Component, OnInit, inject } from '@angular/core';
 import { FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
 import { MatButton } from '@angular/material/button';
@@ -19,6 +20,7 @@ import { AcessoriosForm } from './acessorios.form';
     MatInput,
     MatLabel,
     MatFormField,
+    NgIf,
   ],
   templateUrl: './acessorios-form.component.html',
   styleUrls: ['./acessorios-form.component.css']
@@ -31,7 +33,7 @@ export class AcessoriosFormComponent implements OnInit {
   private router: Router = inject(Router);
   private activatedRoute: ActivatedRoute = inject(ActivatedRoute);
 
-  private acessorioId: string | null;
+  public acessorioId: string | null;
 
   ngOnInit(): void {
     this.acessorioForm = AcessoriosForm.create(this.fb);

@@ -8,7 +8,8 @@
   </div>
 
   <div class="form-actions">
-    <button mat-raised-button type="submit" [disabled]="acessorioForm.invalid">Salvar Acessório</button>
+    <button *ngIf="!acessorioId" mat-raised-button type="submit" [disabled]="acessorioForm.invalid">Salvar Acessório</button>
+    <button *ngIf="!!acessorioId" mat-raised-button type="submit" [disabled]="acessorioForm.invalid">Atualizar Acessório</button>
   </div>
 </form>
 </div>
