@@ -8,7 +8,10 @@ import {
   MatHeaderCell,
   MatHeaderCellDef,
   MatCellDef,
-  MatHeaderRowDef, MatRowDef, MatHeaderRow, MatRow
+  MatHeaderRowDef,
+  MatRowDef,
+  MatHeaderRow,
+  MatRow
 } from '@angular/material/table';
 import { Router } from '@angular/router';
 import { take } from 'rxjs';

@@ -16,7 +16,7 @@ export class AppComponent {
 
   router = inject(Router);
 
-  opened: boolean = false;
+  opened: boolean = true;
 
   public redirectRoutes(rota: string) {
     this.router.navigate([rota]);

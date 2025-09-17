@@ -26,6 +26,14 @@ export class VeiculosService {
     return this.http.put(`http://localhost:8080/veiculos/${veiculoId}`, veiculo);
   }
 
+  public adicionarAcessorioVeiculo(veiculoId: number, acessorioId: number) {
+    return this.http.patch(`http://localhost:8080/veiculos/${veiculoId}/adicionar-acessorio/${acessorioId}`, null);
+  }
+
+  public removerAcessorioVeiculo(veiculoId: number, acessorioId: number) {
+    return this.http.patch(`http://localhost:8080/veiculos/${veiculoId}/remover-acessorio/${acessorioId}`, null);
+  }
+
   public deleteVeiculo(veiculoId: number) {
     return this.http.delete(`http://localhost:8080/veiculos/${veiculoId}`);
   }
